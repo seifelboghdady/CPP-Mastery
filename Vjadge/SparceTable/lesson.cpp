@@ -41,12 +41,16 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int n; cin>>n;
+    int n, q; cin>>n>>q;
     vector<int> arr(n);
     for (int i = 0; i < n; ++i){
         cin >> arr[i];
     }
 
     sparceTable st = sparceTable(arr);
+    while(q--){
+        int l, r; cin>>l>>r;
+        cout<<st.get(l-1, r-1)<<'\n';
+    }
 
 }
